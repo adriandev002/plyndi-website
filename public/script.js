@@ -49,7 +49,7 @@ function initNavToggle(){
 const TRIP_TEMPLATES = {
   bangkok: {
     label: 'Bangkok, Thailand',
-    guideUrl: 'blog-bangkok.html',
+    guideUrl: '/blog-bangkok',
     anchors: [
       'Old City temples: Grand Palace, Wat Pho, Wat Arun',
       'Chinatown (Yaowarat) street food crawl',
@@ -61,7 +61,7 @@ const TRIP_TEMPLATES = {
   },
   bali: {
     label: 'Bali, Indonesia',
-    guideUrl: 'blog-bali.html',
+    guideUrl: '/blog-bali',
     anchors: [
       'Canggu: rice-field walks and beach clubs',
       'Ubud: Tegalalang rice terraces + monkey forest',
@@ -73,7 +73,7 @@ const TRIP_TEMPLATES = {
   },
   tokyo: {
     label: 'Tokyo, Japan',
-    guideUrl: 'blog-tokyo.html',
+    guideUrl: '/blog-tokyo',
     anchors: [
       'Senso-ji Temple + Asakusa old town',
       'Shibuya Crossing + Harajuku Takeshita Street',
@@ -85,7 +85,7 @@ const TRIP_TEMPLATES = {
   },
   taipei: {
     label: 'Taipei, Taiwan',
-    guideUrl: 'blog-taipei.html',
+    guideUrl: '/blog-taipei',
     anchors: [
       'Longshan Temple + old Wanhua district',
       'Raohe or Shilin Night Market food crawl',
@@ -97,7 +97,7 @@ const TRIP_TEMPLATES = {
   },
   kaohsiung: {
     label: 'Kaohsiung, Taiwan',
-    guideUrl: 'blog-kaohsiung.html',
+    guideUrl: '/blog-kaohsiung',
     anchors: [
       'Formosa Boulevard Dome of Light + Liuhe Night Market',
       'Pier-2 Art Center and the harbor at golden hour',
@@ -109,7 +109,7 @@ const TRIP_TEMPLATES = {
   },
   tainan: {
     label: 'Tainan, Taiwan',
-    guideUrl: 'blog-tainan.html',
+    guideUrl: '/blog-tainan',
     anchors: [
       'Beef-soup breakfast + Chihkan Tower',
       'Confucius Temple + Shennong Street',
@@ -121,7 +121,7 @@ const TRIP_TEMPLATES = {
   },
   taitung: {
     label: 'Taitung, Taiwan',
-    guideUrl: 'blog-taitung.html',
+    guideUrl: '/blog-taitung',
     anchors: [
       'Chishang bike ride + railway bento lunch',
       'Luye Highland balloon ride (in season, early morning)',
@@ -133,7 +133,7 @@ const TRIP_TEMPLATES = {
   },
   pingtung: {
     label: 'Kenting (Pingtung), Taiwan',
-    guideUrl: 'blog-pingtung.html',
+    guideUrl: '/blog-pingtung',
     anchors: [
       'Baisha Beach morning, Kenting Street dinner',
       'Eluanbi Lighthouse + southern-tip coastal trail',
@@ -145,7 +145,7 @@ const TRIP_TEMPLATES = {
   },
   hualien: {
     label: 'Hualien & Taroko Gorge, Taiwan',
-    guideUrl: 'blog-hualien.html',
+    guideUrl: '/blog-hualien',
     anchors: [
       'Taroko: Shakadang Trail (check open trails first)',
       'Swallow Grotto + Tunnel of Nine Turns',
@@ -157,7 +157,7 @@ const TRIP_TEMPLATES = {
   },
   chiangmai: {
     label: 'Chiang Mai, Thailand',
-    guideUrl: 'blog-chiangmai.html',
+    guideUrl: '/blog-chiangmai',
     anchors: [
       'Old City temple walk: Wat Phra Singh, Wat Chedi Luang',
       'Doi Suthep at sunset',
@@ -169,7 +169,7 @@ const TRIP_TEMPLATES = {
   },
   seoul: {
     label: 'Seoul, South Korea',
-    guideUrl: 'blog-seoul.html',
+    guideUrl: '/blog-seoul',
     anchors: [
       'Gyeongbokgung Palace + hanbok rental',
       'Bukchon Hanok Village (go early)',
@@ -181,7 +181,7 @@ const TRIP_TEMPLATES = {
   },
   singapore: {
     label: 'Singapore',
-    guideUrl: 'blog-singapore.html',
+    guideUrl: '/blog-singapore',
     anchors: [
       'Maxwell Food Centre or Lau Pa Sat hawker crawl',
       'Gardens by the Bay (late afternoon into the night show)',
@@ -193,7 +193,7 @@ const TRIP_TEMPLATES = {
   },
   paris: {
     label: 'Paris, France',
-    guideUrl: 'blog-paris.html',
+    guideUrl: '/blog-paris',
     anchors: [
       'Louvre (timed entry, Carrousel entrance)',
       'Eiffel Tower view from Trocadéro',
@@ -205,7 +205,7 @@ const TRIP_TEMPLATES = {
   },
   rome: {
     label: 'Rome, Italy',
-    guideUrl: 'blog-rome.html',
+    guideUrl: '/blog-rome',
     anchors: [
       'Colosseum + Roman Forum + Palatine Hill (timed entry)',
       'Vatican Museums + Sistine Chapel + St. Peter\u2019s Basilica',
@@ -217,7 +217,7 @@ const TRIP_TEMPLATES = {
   },
   hanoi: {
     label: 'Hanoi, Vietnam',
-    guideUrl: 'blog-hanoi.html',
+    guideUrl: '/blog-hanoi',
     anchors: [
       'Old Quarter wander (36 streets)',
       'Egg coffee at a classic cafe',
@@ -229,7 +229,7 @@ const TRIP_TEMPLATES = {
   },
   danang: {
     label: 'Da Nang, Vietnam',
-    guideUrl: 'blog-danang.html',
+    guideUrl: '/blog-danang',
     anchors: [
       'Han River promenade + Dragon Bridge (fire show Sat/Sun 9pm)',
       'My Khe Beach sunrise swim',
@@ -241,7 +241,7 @@ const TRIP_TEMPLATES = {
   },
   hoian: {
     label: 'Hoi An, Vietnam',
-    guideUrl: 'blog-hoian.html',
+    guideUrl: '/blog-hoian',
     anchors: [
       'Ancient Town at 7am (buy the combo ticket)',
       'Cao lau + banh mi food crawl',
@@ -253,7 +253,7 @@ const TRIP_TEMPLATES = {
   },
   hochiminh: {
     label: 'Ho Chi Minh City, Vietnam',
-    guideUrl: 'blog-hochiminh.html',
+    guideUrl: '/blog-hochiminh',
     anchors: [
       'District 1 walk: Nguyen Hue, Post Office, Notre-Dame exterior',
       'War Remnants Museum + Independence Palace',
@@ -265,7 +265,7 @@ const TRIP_TEMPLATES = {
   },
   quynhon: {
     label: 'Quy Nhon, Vietnam',
-    guideUrl: 'blog-quynhon.html',
+    guideUrl: '/blog-quynhon',
     anchors: [
       'City beach morning + banh xeo tom nhay',
       'Ghenh Rang + Queen\'s Beach',
@@ -277,7 +277,7 @@ const TRIP_TEMPLATES = {
   },
   phuquoc: {
     label: 'Phu Quoc, Vietnam',
-    guideUrl: 'blog-phuquoc.html',
+    guideUrl: '/blog-phuquoc',
     anchors: [
       'Long Beach or Ong Lang beach morning',
       'Duong Dong night market dinner',
@@ -289,7 +289,7 @@ const TRIP_TEMPLATES = {
   },
   osaka: {
     label: 'Osaka, Japan',
-    guideUrl: 'blog-osaka.html',
+    guideUrl: '/blog-osaka',
     anchors: [
       'Osaka Castle + Amazing Pass sights',
       'Dotonbori at night: takoyaki and neon',
@@ -301,7 +301,7 @@ const TRIP_TEMPLATES = {
   },
   okinawa: {
     label: 'Okinawa, Japan',
-    guideUrl: 'blog-okinawa.html',
+    guideUrl: '/blog-okinawa',
     anchors: [
       'Kokusai Street + Makishi Market (Naha)',
       'Okinawa soba or soki soba lunch',
@@ -313,7 +313,7 @@ const TRIP_TEMPLATES = {
   },
   hokkaido: {
     label: 'Hokkaido, Japan',
-    guideUrl: 'blog-hokkaido.html',
+    guideUrl: '/blog-hokkaido',
     anchors: [
       'New Chitose to Sapporo train + Susukino',
       'Odori Park + Sapporo Beer Museum',
@@ -325,7 +325,7 @@ const TRIP_TEMPLATES = {
   },
   phuket: {
     label: 'Phuket, Thailand',
-    guideUrl: 'blog-phuket.html',
+    guideUrl: '/blog-phuket',
     anchors: [
       'Kata or Karon beach morning',
       'Big Buddha + Wat Chalong (before 11am)',
@@ -337,7 +337,7 @@ const TRIP_TEMPLATES = {
   },
   kohsamui: {
     label: 'Koh Samui, Thailand',
-    guideUrl: 'blog-kohsamui.html',
+    guideUrl: '/blog-kohsamui',
     anchors: [
       'Beach morning in Bophut or Lamai',
       'Big Buddha + Na Muang waterfall',
@@ -349,7 +349,7 @@ const TRIP_TEMPLATES = {
   },
   kyoto: {
     label: 'Kyoto, Japan',
-    guideUrl: 'blog-kyoto.html',
+    guideUrl: '/blog-kyoto',
     anchors: [
       'Fushimi Inari at sunrise',
       'Arashiyama Bamboo Grove early morning',
@@ -361,7 +361,7 @@ const TRIP_TEMPLATES = {
   },
   hongkong: {
     label: 'Hong Kong',
-    guideUrl: 'blog-hongkong.html',
+    guideUrl: '/blog-hongkong',
     anchors: [
       'Victoria Peak (booked ahead)',
       'Dim sum crawl (Tim Ho Wan or cart-service hall)',
@@ -373,7 +373,7 @@ const TRIP_TEMPLATES = {
   },
   kualalumpur: {
     label: 'Kuala Lumpur, Malaysia',
-    guideUrl: 'blog-kualalumpur.html',
+    guideUrl: '/blog-kualalumpur',
     anchors: [
       'Petronas Towers + KLCC Park',
       'Batu Caves (early morning)',
@@ -385,7 +385,7 @@ const TRIP_TEMPLATES = {
   },
   cebu: {
     label: 'Cebu, Philippines',
-    guideUrl: 'blog-cebu.html',
+    guideUrl: '/blog-cebu',
     anchors: [
       'Kawasan Falls canyoneering',
       'Moalboal sardine run snorkel',
@@ -397,7 +397,7 @@ const TRIP_TEMPLATES = {
   },
   barcelona: {
     label: 'Barcelona, Spain',
-    guideUrl: 'blog-barcelona.html',
+    guideUrl: '/blog-barcelona',
     anchors: [
       'Sagrada Família (booked weeks ahead)',
       'Park Güell monumental zone',

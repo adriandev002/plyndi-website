@@ -154,3 +154,53 @@
 /* ---------- Work page (/work.html) ---------- */
 .work-tags{ list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: -8px 0 24px; }
 .work-tags li{ font-size: .8rem; font-weight: 600; color: var(--teal-deep); background: var(--teal-tint); padding: 4px 10px; border-radius: 20px; }
+
+/* ---------- Services hub (/services/) ---------- */
+.sx-eyebrow{ font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--teal-deep); margin-bottom: 10px; }
+.sx-hero h1{ max-width: 17ch; }
+.sx-hero h1 em{ font-style: italic; color: var(--teal-deep); }
+.sx-hero .lede{ max-width: 60ch; }
+.sx-trust{ list-style: none; padding: 0; margin: 26px 0 0; display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: .92rem; color: var(--ink-soft); }
+.sx-trust li{ position: relative; padding-left: 22px; }
+.sx-trust li::before{
+  content: ''; position: absolute; left: 2px; top: 7px;
+  width: 9px; height: 5px; border-left: 2px solid var(--teal); border-bottom: 2px solid var(--teal);
+  transform: rotate(-45deg);
+}
+.sx-sub{ color: var(--ink-soft); max-width: 62ch; margin-top: 6px; }
+
+.sx-offers{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.sx-offer{
+  display: flex; flex-direction: column; gap: 8px; padding: 24px 22px;
+  background: var(--white); border: 1px solid var(--line); border-radius: 12px;
+  color: var(--ink); text-decoration: none; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.sx-offer:hover{ transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--teal); }
+.sx-offer h3{ font-size: 1.2rem; margin: 4px 0 0; }
+.sx-offer p{ color: var(--ink-soft); font-size: .94rem; margin: 0; }
+.sx-icon{ width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--teal-tint); color: var(--teal-deep); font-size: 1.25rem; }
+.sx-link{ margin-top: auto; padding-top: 8px; font-weight: 700; font-size: .9rem; color: var(--teal-deep); }
+
+.sx-work .work-grid{ grid-template-columns: repeat(2, 1fr); }
+
+.sx-why{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
+.sx-why h3{ font-size: 1.1rem; margin-bottom: 6px; color: var(--teal-deep); }
+.sx-why p{ color: var(--ink-soft); font-size: .94rem; margin: 0; }
+
+.sx-faq-wrap{ max-width: 820px; }
+.sx-faq{ display: grid; gap: 10px; margin-top: 18px; }
+.sx-faq details{ background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 0 20px; }
+.sx-faq summary{ cursor: pointer; list-style: none; padding: 16px 28px 16px 0; font-weight: 700; color: var(--teal-deep); position: relative; }
+.sx-faq summary::-webkit-details-marker{ display: none; }
+.sx-faq summary::after{ content: '+'; position: absolute; right: 0; top: 12px; font-size: 1.4rem; font-weight: 400; color: var(--teal); }
+.sx-faq details[open] summary::after{ content: '\2212'; }
+.sx-faq details p{ color: var(--ink-soft); margin: 0 0 18px; }
+.sx-faq a{ color: var(--teal-deep); font-weight: 600; }
+
+@media (max-width: 960px){
+  .sx-offers, .sx-why{ grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px){
+  .sx-offers, .sx-why, .sx-work .work-grid{ grid-template-columns: 1fr; }
+  .sx-trust{ gap: 8px 16px; }
+}
